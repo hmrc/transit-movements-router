@@ -3,9 +3,9 @@ import sbt.*
 object AppDependencies {
 
   private val catsVersion = "2.13.0"
-  private val catsRetryVersion = "4.0.0"
+  private val catsRetryVersion = "3.1.3"
   private val boostrapPlayVersion = "10.9.0"
-  private val pekkoVersion = "2.0.0"
+  private val pekkoVersion = "1.5.0"
 
   val compile: Seq[ModuleID] = Seq(
     "uk.gov.hmrc" %% "bootstrap-backend-play-30" % boostrapPlayVersion,
