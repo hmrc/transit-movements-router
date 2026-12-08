@@ -17,7 +17,7 @@ object AppDependencies {
     "org.apache.pekko" %% "pekko-connectors-xml" % "1.3.0",
     "io.lemonlabs" %% "scala-uri" % "4.0.3",
     "org.typelevel" %% "alleycats-core" % catsVersion,
-    "uk.gov.hmrc" %% "internal-auth-client-play-30" % "4.3.0",
+    "uk.gov.hmrc" %% "internal-auth-client-play-30" % "4.4.0",
     "org.apache.pekko" %% "pekko-protobuf-v3" % pekkoVersion,
     "org.apache.pekko" %% "pekko-serialization-jackson" % pekkoVersion,
     "org.apache.pekko" %% "pekko-stream" % pekkoVersion,
